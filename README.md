@@ -258,3 +258,7 @@ Ghi chú kỹ thuật:
 - UIT-VSMEC là bình luận mạng xã hội, lệch miền so với lời tâm sự.
 - Không phân loại cảm xúc từ giọng nói; tông giọng chỉ là tín hiệu phụ (mức kích động).
 - Không tuyên bố độ chính xác đa phương thức.
+
+## Giấy phép
+
+Mã nguồn phát hành theo [giấy phép MIT](LICENSE). Mô hình, bộ dữ liệu và bài hát mà dự án sử dụng hoặc dẫn link tới vẫn theo giấy phép và bản quyền riêng của chủ sở hữu.
